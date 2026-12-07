@@ -11,10 +11,10 @@ if you don't want to hunt the mystery you can use the help button to show a path
 ## want to take a peak
 
 
-![screan](./23.png)
+![screan](./15.png)
 
 
-![screan](./23.png)
+![screan](./19.png)
 
 ## about the project 
 this is my project for hack club program , Terra 
