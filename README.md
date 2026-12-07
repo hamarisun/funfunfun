@@ -11,6 +11,12 @@ if you don't want to hunt the mystery you can use the help button to show a path
 ## want to take a peak
 
 
+![screan](./23.png)
+
+
+![screan](./23.png)
+
 ## about the project 
 this is my project for hack club program , Terra 
-i made it into the project that it is now inspired by a Crescent (also a Hack Club program) card The Big Red Button
+i made it into the project that it is now inspired by a Crescent (also a Hack Club program) card The Big Red Button. In the end I think i ended with something bizarre.
+but that's ok i think.
