@@ -1,0 +1,241 @@
+body {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-height: 100vh;
+  margin: 0;
+   background:
+    radial-gradient(circle at 20%, rgba(255, 255, 255, 0.55)0 1px, transparent 1.5px),
+    radial-gradient(circle at 20%, rgba(75, 48, 37, 0.035) 0 1px, transparent 5px),
+  #40b6ff;
+    background-size: 17px 17px, 23px 23px, auto;
+  font: 20px system-ui;
+}
+#butn{
+  display: grid;
+  place-content: center;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  height: 100vh;
+  width: 100vw;
+  background-color: #fff;
+}
+#button{
+  background-color: red;
+  transform: scale(7.0);
+  height: 30px;
+  width: 80px;
+}
+#button:hover {
+  transition: all 1s ease;
+  height: 80px; 
+  width: 30px;
+  font-size: 1px;
+}
+#button:focus{
+  transition: all 0.2s ease;
+  opacity: 0;
+}
+header{
+  display: flex;
+  visibility: hidden;
+  position: fixed;
+  flex-direction: row;
+  width: 100%;
+  height: 60px;
+  text-align: center;
+  font-size: 30px;    
+  background-color: #40b6ffad;
+  color: #fcfbfc;
+  z-index: 100;
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+}
+#helpdiv{
+  z-index: 100;
+  display: none;
+  top: 0;
+  left: 0;
+  position: fixed;
+  width: 200vh;
+  height: 100vw;
+  background-color: #ff9c407b;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  place-content: center;
+  align-items: center;
+  color: #fcfbfc;
+  font-size: 30px;
+  text-align: center;
+}
+#helpin{
+  margin-top: -800px;
+  margin-left: -100px;
+  width:200px;
+  height: 200px;
+  background-color: #40ffcfad;
+  color: #fcfbfc;
+  font-size: 30px;
+  text-align: center;
+}
+#mm{
+  display: none;
+}
+#back{
+  z-index: 200;
+  display: none;
+  top: 0;
+  left: 0;
+  position: fixed;
+  width: 200vh;
+  height: 100vw;
+  background-color: #ffd5ad7b;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  place-content: center;
+  align-items: center;
+  color: #fcfbfc;
+  font-size: 30px;
+  text-align: center;
+}
+#backin{
+  margin-top: -700px;
+  text-align: center;
+}
+
+.center{
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+}
+#ok{
+  z-index: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  background-color: transparent;
+  z-index: 1;
+}
+.textdiv{
+  width: 100px;
+  height: 110px;
+  background-color: #f8de15;
+
+}
+.text:hover{
+  transition: 0.2s ease;
+  font-size: 30px;
+  animation: what 1s infinite;
+}
+.red{
+  background-color: #ff0000;
+  border-radius: 50%;
+  height: 100px;
+  width: 100px;
+  color: transparent;
+}
+.red:hover{
+  font-variant: small-caps;
+  color: #fff;
+  animation: redd 1s infinite;
+}
+#red1{
+  margin-top: -20px;
+  margin-left: -20px;
+}
+.zigzag{
+  background-color: #00f7ff;
+  height: 100px;
+  width: 100px;
+  clip-path: polygon(
+  0 0,       /* top left corner */
+  100% 0,    /* top right corner */
+  85% 5%,  
+  100% 10%, 
+  85% 15%,  
+  100% 20%, 
+  85% 25%,
+  100% 30%,
+  85% 35%,
+  100% 40%,
+  85% 45%,
+  100% 50%,85% 55%,100% 60%,85% 65%,100% 70%,85% 75%,100% 80%,85% 85%,100% 90%,85% 95%,100% 100%,
+  0 100%     /* bottom left corner */
+);
+}
+.star{
+   background-color: #f6ff00;
+  height: 100px;
+  width: 100px;
+  clip-path: polygon(50% 5%, 61% 40%, 98% 40%, 68% 62%, 79% 96%, 50% 75%, 21% 96%, 32% 62%, 2% 40%, 39% 40%);
+}
+#two{
+  display: none;
+  margin: 5px;
+  width: 80px;
+  height: 80px;
+  border: solid 5px transparent;
+  color: transparent;
+  place-content: center;
+  justify-items: center;
+  
+}
+#two:hover{
+  transition: 0.2s ease;
+  animation: what2 1s infinite;
+  color: #000;
+}
+#three:hover{
+  transition: all 0.5s  ease;
+  scale: 0.08;
+}
+#three:focus{
+  transform: all 3s ease;
+  background-color: #f9e132;
+  scale: 2;
+}
+#three-1{
+  display: none;
+  color: #ff0000;
+  font-size: 50px;
+}
+#three-2{
+  display: none;
+}
+#red3{
+  margin-top: -10px;
+  margin-left: 20px;
+  font-size: 50px;
+  color: #fff;
+}
+
+@keyframes what {
+  0%   {color: rgb(54, 0, 90);}
+  25%  {color: rgb(255, 0, 162);}
+  50%  {color: rgb(148, 0, 151);}
+  100% {color: rgb(27, 0, 73);}
+  
+}
+ @keyframes what2 {
+  0%   {border-color: rgb(197, 0, 0);}
+  20%  {border-color: rgb(198, 208, 2);}
+  40%  {border-color: rgb(0, 195, 110);}
+  60% {border-color: rgb(2, 23, 161);}
+  80% {border-color: rgb(187, 0, 255);}
+  100% {border-color: rgb(255, 0, 157);}
+ }
+
+@keyframes redd {
+  0%   {background-color: rgb(197, 0, 0);}
+  20%  {background-color: rgb(208, 57, 2);}
+  40%  {background-color: rgb(195, 91, 0);}
+  60% {background-color: rgb(161, 26, 2);}
+  80% {background-color: rgb(255, 0, 38);}
+  100% {background-color: rgb(255, 0, 64);}
+ }
