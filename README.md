@@ -1,6 +1,6 @@
 # find the mystery 
 
-** funfunfun **
+*funfunfun*
 
 ## what can you do ?
 
